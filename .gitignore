@@ -1,0 +1,10 @@
+# Compiled Java classes and archives
+*.class
+*.jar
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Generated runtime event logs (keep data/sample_events.csv tracked)
+data/runtime_events.csv
