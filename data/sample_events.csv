@@ -1,0 +1,15 @@
+timestamp,user_id,flag_key,variant,event_type
+2026-12-04T06:00:00Z,u1,new_checkout,control,exposure
+2026-12-04T06:01:00Z,u2,new_checkout,treatment,exposure
+2026-12-04T06:02:00Z,u3,new_checkout,control,exposure
+2026-12-04T06:03:00Z,u4,new_checkout,treatment,exposure
+2026-12-04T06:04:00Z,u5,new_checkout,control,exposure
+2026-12-04T06:05:00Z,u6,new_checkout,treatment,exposure
+2026-12-04T06:06:00Z,u7,new_checkout,control,exposure
+2026-12-04T06:07:00Z,u8,new_checkout,treatment,exposure
+2026-12-04T06:08:00Z,u9,new_checkout,control,exposure
+2026-12-04T06:09:00Z,u10,new_checkout,treatment,exposure
+2026-12-04T06:10:00Z,u2,new_checkout,treatment,conversion
+2026-12-04T06:11:00Z,u4,new_checkout,treatment,conversion
+2026-12-04T06:12:00Z,u6,new_checkout,treatment,conversion
+2026-12-04T06:13:00Z,u1,new_checkout,control,conversion
